@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 3,
+  "version": 4,
   "policy": {
     "googleRewardedMinIntervalMinutes": 20,
     "promoSeconds": 10
@@ -373,6 +373,47 @@
         "ko": "휴대폰에서 PDF 스캔, 병합, 분할, 압축, 변환. 계정이 필요 없습니다.",
         "zh-Hans": "在手机上扫描、合并、拆分、压缩和转换 PDF，无需账号。",
         "zh-Hant": "在手機上掃描、合併、分割、壓縮和轉換 PDF，不需要帳戶。"
+      }
+    },
+    {
+      "package": "com.mobilecastle.convertcraft",
+      "name": "ConvertCraft: Unit Converter",
+      "audience": "general",
+      "since": "2026-12-03",
+      "banner": {
+        "url": "convertcraft/banner-1.webp",
+        "sha256": "17afc3e4d8985072036f529c13c1147ac74b9331d0cf06f928ae56d6bba8ff9f",
+        "bytes": 23424
+      },
+      "promo": {
+        "url": "convertcraft/promo-1.webp",
+        "sha256": "7f11af3017c319373fd9e98af01b9f05b8d574b5aec8a90cef769396ed30530d",
+        "bytes": 81698
+      },
+      "promoLandscape": {
+        "url": "convertcraft/promo-landscape-1.webp",
+        "sha256": "58961ac00842df560a701078aec33e8e61344533cc0491489a72e67f77c24dc8",
+        "bytes": 73720
+      },
+      "text": {
+        "en": "Fast unit conversions for daily life, science, engineering and cooking.",
+        "de": "Schnelle Einheitenumrechnung für Alltag, Wissenschaft, Technik und Küche.",
+        "es": "Conversor de unidades rápido: día a día, ciencia, ingeniería y cocina.",
+        "fr": "Convertisseur d'unités rapide : quotidien, sciences, ingénierie et cuisine.",
+        "it": "Convertitore di unità rapido: vita quotidiana, scienza, ingegneria e cucina.",
+        "pt": "Conversor de unidades rápido: dia a dia, ciência, engenharia e culinária.",
+        "nl": "Snel eenheden omrekenen voor het dagelijks leven, wetenschap, techniek en koken.",
+        "ru": "Быстрый перевод единиц для быта, науки, техники и кулинарии.",
+        "pl": "Szybkie przeliczanie jednostek na co dzień, w nauce, inżynierii i kuchni.",
+        "tr": "Günlük yaşam, bilim, mühendislik ve mutfak için hızlı birim dönüştürme.",
+        "ar": "تحويل سريع للوحدات في الحياة اليومية والعلوم والهندسة والطبخ.",
+        "hi": "रोज़मर्रा, विज्ञान, इंजीनियरिंग और खाना पकाने के लिए तेज़ इकाई रूपांतरण।",
+        "id": "Konversi satuan yang cepat untuk sehari-hari, sains, teknik, dan memasak.",
+        "vi": "Chuyển đổi đơn vị nhanh cho đời sống, khoa học, kỹ thuật và nấu ăn.",
+        "ja": "日常生活、科学、工学、料理のための高速な単位変換。",
+        "ko": "일상생활, 과학, 공학, 요리를 위한 빠른 단위 변환.",
+        "zh-Hans": "快速换算日常生活、科学、工程和烹饪中的单位。",
+        "zh-Hant": "快速換算日常生活、科學、工程和烹飪中的單位。"
       }
     },
     {
